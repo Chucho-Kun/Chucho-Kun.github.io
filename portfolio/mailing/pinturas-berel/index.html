@@ -1,0 +1,192 @@
+<html><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css?family=Cabin:400,700" rel="stylesheet">
+<link rel="shortcut icon" href="images/favicon.ico">
+<style type="text/css">
+    body{font-family: Raleway,sans-serif;margin:0px;}table{font-family: Raleway,sans-serif;border-collapse: collapse;}
+    .separador{border-bottom: dotted 6px darkred;width: 80%;display: inline-block;}
+    a{text-decoration:none;}
+    div{ text-align: center; font-size: 14px; font-weight: bold; font-family: arial; }
+    .canasta {max-width: 500px;display: inline-block;width: 100%;padding: 1px 6px;border-radius: 10px;}
+
+</style>
+<title>Recibo de Compra</title>
+</head>
+
+<body style="background-color: #efefef;">
+
+<div style="width: 100%;text-align: center;background-color: white;">
+
+    <img style="width: 87px;margin: 11px 0px;" src="resources/logoBerel.png">
+    <p class="" style="background-image: linear-gradient(to right,#83B831,#4EC2EE,#273580,#D30568,#F0812A,#FDD006);font-weight: bold;color:white;height: 8px;"></p>
+
+</div>
+
+<div style="width: 100%;text-align: center;padding-bottom:30px;">
+    <table border="0" style="width: 100%;max-width: 600px;display: inline-table;text-align:center;">
+    <tbody>
+        <tr>
+            <td>
+                <div background-color:#efefef;="" style="border-radius: 15px;position: relative;">
+                <div class="textoStyle" style="margin-bottom:10px;text-align: center;position: relative;top: 11px;"></div>
+                <div style="background-color: white;border-radius: 15px;"><div>
+
+
+<div style="text-align:center;margin-bottom: -20px;">
+    
+    <p style="font-weight:bold;font-size:18px;padding-top:30px;font-family:Cabin,sans-serif;font-style: italic;text-transform:uppercase">'.$clienteName.'</p>
+    <div>Gracias por tu compra</div>
+    <div>Orden: '.$idOrden.'</div>
+
+<div class="fichaCarrito" style="text-align: center;position: relative;text-align: center;padding: 10px;">
+
+    <div class="canasta">
+        
+
+        <div id="" style="margin:5px 0px;background-color:#efefef;border-radius:8px;">
+                                    <table style="border-collapse: collapse; width: 100%; height: 36px;" border="0">
+                                    <tbody>
+                                        <tr style="height: 18px;">
+                                            <td style="width: 25%; height: 36px;" rowspan="2">
+                                                <img width="120" style="position: relative;left: 6px;border-radius: 7px;padding: 8px;" src="fotos/638.jpg">   
+                                                
+                                            </td>
+                                            <td style="width: 25%; height: 16px;" colspan="3">
+                                                <div style="font-size: 16px;font-weight: bold;">Pintura Aceite Berelinte | 500ml</div> <div style="font-size:12px;font-weight: 100;">Rojo Escarlata</div>
+                                            </td>
+                                        </tr>
+                                        <tr style="height: 18px;">
+                                            <td style="width: 30%; height: 18px;">
+                                                <div style="font-size: 14px;text-align: center;">$120.00 x Unidad</div>
+                                            </td>
+                                            <td style="width: 25%; height: 18px;">
+                                                <div style="font-weight: bold;font-size: 16px;position: relative;top: 5px;">
+
+                                                    <div style="font-size: 14px;text-align: center;">2 Unidades</div>
+
+                                                </div>
+                                            </td>
+                                            <td style="width: 25%; height: 18px;">
+                                                <div style="color: red;font-weight: bold;font-size: 16px;text-align: center;">$240.00</div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                    </table>
+        </div>
+
+
+    </div>
+
+        <div style="text-align: right;right: 5px;position: relative;width: 100%;max-width: 500px;display: inline-block;">
+            <table width="100%" border="1" cellpadding="5" style="font-weight: 100;border-radius: 15px;border-color: white;border: solid 1px #efefef; margin: 20px 0px;">
+            <tbody>
+                <tr>
+                    <td> SubTotal: </td>
+                    <td width="20%">
+                        <div class="subTotal preciosNormales">$240.00</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td> Costos de Envío: </td>
+                    <td>
+                        <div class="precioEnvio preciosNormales">$8.50</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td> Monto a Pagar: </td>
+                    <td>
+                        <div class="sumaTotal" style="height: 36px;font-weight: bold;font-size: 19px;color: red;position: relative;top: 3px;">$248.50</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <div style="font-size: 14px;">Vendedor que lo atendió:</div>
+                        <div class="" style="font-size: 14px;font-weight: bold;">Jesus Peralta</div>
+                    </td>
+                </tr>
+            </tbody>
+            </table>
+        </div>
+
+         <div>
+            
+            <div><table border="0" width="100%" style="max-width: 500px;background-color: #efefef;height: 320px;display: inline-table;border-radius: 14px;">
+                        <tbody><tr>
+                        <td width="50%">
+                        <div style="font-size: 14px;color: gray;">Nombre del Comprador:</div>
+                        <div style="font-weight:bold;text-transform: uppercase;">'.strtoupper( $nombre_cliente ).'</div>
+                        </td>
+                        <td width="50%">
+                        <div style="font-size: 14px;color: gray;">Telefono:</div>
+                        <div style="font-weight:bold;text-transform: uppercase;">'.$telefono_envio.'</div>
+                        </td>
+                        </tr>
+                        <tr>
+                        <td colspan="2">
+                        <div style="font-size: 14px;color: gray;">Dirección de entrega:</div>
+                        <div style="font-weight:bold;text-transform: uppercase;">'.$direccion_envio.'</div>
+                        </td>
+                        </tr>
+                        <tr>
+                        <td colspan="2">
+                        <div style="font-size: 14px;color: gray;">Entre calles:</div>
+                        <div style="font-weight:bold;text-transform: uppercase;">'.$entrecalles_envio.'</div>
+                        </td>
+                        </tr>
+                        <tr>
+                        <td colspan="2">
+                        <div style="font-size: 14px;color: gray;">Correo Electrónico del Comprador:</div>
+                        <div style="font-weight:bold;text-transform: uppercase;">'.$correo_cliente.'</div>
+                        </td>
+                        </tr>
+                        <tr>
+                        <td width="50%">
+                        <div style="font-size: 14px;color: gray;">Ciudad / Municipio:</div>
+                        <div style="font-weight:bold;text-transform: uppercase;">'.$ciudad_envio.'</div>
+                        </td>
+                        <td width="50%">
+                        <div style="font-size: 14px;color: gray;">CP:</div>
+                        <div style="font-weight:bold;text-transform: uppercase;">'.$cp_envio.'</div>
+                        </td>
+                        </tr>
+                        </tbody></table></div>
+
+
+         </div>
+
+        <div style="text-align: right;right: 5px;position: relative;width: 100%;max-width: 500px;display: inline-block;"></div>
+</div>
+
+
+
+</div>
+
+<div class="separador"></div>
+
+<img src="sliders/home/C.jpeg" width="100%" style="margin: 25px 0px;">
+
+</div>
+
+</div>
+
+
+</div>
+
+ 
+</div>
+
+            </td>
+        </tr>
+    </tbody>
+    </table>
+</div>
+
+        <div style="background-color: black;color: white !important;padding: 10px;text-decoration: none;text-align: center;">
+            <a href="https://pinturasberelcentro.com.mx" style="color: white !important;font-size: 14px;display: inline-block;">www.pinturasberelcentro.com.mx/</a>
+        </div>
+
+
+</body>
+
+</html>

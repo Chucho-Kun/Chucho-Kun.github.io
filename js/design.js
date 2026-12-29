@@ -3,7 +3,7 @@ let sitios =
 [
 { 
   nombre:"Sales box design mockup", 
-  url: "https://storiesbehindsongs.com/designerPortfolio/odm/odm.pdf", 
+  url: "/portfolio/designerPortfolio/odm/odm.pdf", 
   img:"odm_" , 
   text:"Corporate PDF showing the user interface and subsequent development of the new sales panel for the website odm.com.mx, for both desktop and mobile devices."
 },{ 

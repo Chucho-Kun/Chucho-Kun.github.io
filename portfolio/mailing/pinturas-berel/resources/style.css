@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap');
+
+.menuHeader{background-color: white;position: fixed;width: 100%;z-index: 1;margin-top: 25px;}
+.cintaTitular{color: white;background-color: #fd4d05;padding: 6px 0px;font-size: 12px;font-weight: bold;position: fixed;top: 0px;z-index: 999;width: 100%;}
+.lateralIzq{max-width: 250px;display: inline-table;background-color: white;border-top: 5px solid rgb(214, 43, 48);border-radius: 0px 0px 8px 8px;}
+.menuCentral{max-width: 500px;display: inline-table;background-color: #fff;border-top: 5px solid #d62b30;border-radius: 0 0 8px 8px;margin-bottom: 20px;position: relative;top: 11px;}
+.lateralDer{max-width: 326px;display: inline-table;background-color: #fff;border-top: 5px solid #d62b30;border-radius: 0 0 8px 8px;position: relative;top: 14px;}
+.tituloPopulares{text-align: left;font-size: 14px;color: #272727;margin-bottom: 10px;}
+.misCategorias{padding: 5px;font-size: 12px;text-align: left;margin: 2px;border: solid 1px gray;cursor: pointer;display: inline-block;color: #303030;border-radius: 4px;text-transform: uppercase;}
+#textoContenido{font-family: Arial;font-size: 13px;text-align: left;padding-bottom: 10px;color: rgb(73, 73, 73);font-weight: 400;}
+.resumen{font-family: Arial;font-size: 14px;text-align: left;color: rgb(73, 73, 73);font-style: italic;}
+cat{padding: 15px;font-size: 15px;text-align: left;margin: 2px;cursor: pointer;display: inline-block;color: #313131;text-transform: uppercase;font-weight: bold;width: auto;}
+cat:hover{text-decoration: underline;}
+p{font-size: 25px;}
+.nombreCanal{font-size: 14px;color: #555555;text-align: left;padding-left: 5px;}; 
+.masVideos{border: solid 1px gray;border-radius: 8px;padding: 5px;text-align: center;cursor: pointer;font-size: 12px;width: 100px;font-weight: bold;}
+main{padding-top: 80px;}
+
+@media (max-width: 1000px){.navEscritorio{ display: none;} cat{padding: 5px;} main{padding-top: 122px;} .imgFinal{width: 300px; height: 225px;}}
+@media (min-width: 1001px){.navMovil{ display: none; }}
+@media (max-width: 830px){.lateral{top:0px !important;}}
+
+.channel{background-color: #efefef;border-radius: 9px;padding: 3px;cursor: pointer;}
+
+.contenedor{display: block; margin: 20px auto; width: 100%; max-width: 831px;  }
+.reproductor { display: block;width: 100%;height: 100%;padding-bottom: 56.25%;overflow: hidden;position: relative;cursor: pointer;border-radius: 18px 18px 0px 0px;top: 34px;right: -2px;max-width: 825px; }
+img.imagen-previa { display: block; left: 0; bottom: 0;margin: auto; max-width: 100%; width: 100%; position: absolute; right: 0; top: 0; height: auto }
+div.youtube-play { height: 64px; width: 64px; left: 50%; top: 50%; margin-left: -36px; margin-top: -36px;opacity:0.7;position: absolute; background: url("https://youtubeapi.org/video-blog/resources/youtube-64.png") no-repeat; }
+div.youtube-play:hover{opacity:1; }
+#youtube-iframe { width: 100%; height: 100%; position: absolute; top: 0; left: 0; }
+.lateral{display: inline-table;text-align: center;background-color: white;border-top: 5px solid #d62b30;position: relative;top: -176px;}
+h1{text-align: left;padding-left: 10px;font-size: 23px;color: #1c507f;height: 90px;}
+a{text-decoration: none;color: #313131;}

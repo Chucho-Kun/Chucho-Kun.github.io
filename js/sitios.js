@@ -1,6 +1,12 @@
 
 let sitios = 
 [
+{ nombre:"Stories Behind The Songs", 
+  url: "https://storiesbehindsongs.com", 
+  img:"stories", 
+  github:"https://github.com/Chucho-Kun/next-storiesbehindsongs-web",
+  text:"A blog-style website focused on stories within songs. Developed using the Next PERM architecture to improve technical SEO."
+},
 { nombre:"Ferredip - Herramientas", 
   url: "https://ferredip.com.mx/", 
   img:"ferredip", 
@@ -18,11 +24,6 @@ let sitios =
   img:"odm",
   github:false, 
   text:"A website dedicated to selling bus tickets via a booking interface where users select their origin, destination, schedule, and number of passengers. It features banners and promotions in a carousel format, as well as a news section linked to the official blog's news feed."
-},{ nombre:"Stories Behind The Songs", 
-  url: "https://storiesbehindsongs.com", 
-  img:"stories", 
-  github:false,
-  text:"This blog-style website lists and categorizes various songs—featuring stories and videos sourced via the YouTube by band, album, and view count. It includes a search function based on keywords and categories, and each article is automated with SEO optimization and rich cards for photos, articles, and videos. The blog is linked to YouTube channels in both English and Spanish to boost organic traffic. In line with recent Google search updates, plans are in place to include short-form vertical videos to appear in a dedicated section of the search results."
 },{ 
   nombre:"CRM Vendedores", 
   url: "https://crm-graphql-client-nine.vercel.app/", 
@@ -53,12 +54,6 @@ let sitios =
   img:"recipe" , 
   github:"https://github.com/Chucho-Kun/recipe-finder-react",
   text:"A recipe search engine that queries the www.thecocktaildb.com API to filter recipes based on different ingredients, as well as request a recipe using nvidia/llama-3.3-nemotron-super49b-v1:free AI Model API. The platform allows save recipes in a My Favorites section"
-},{ 
-  nombre:"Food Stack", 
-  url: "https://food-stack-next.vercel.app/order/cafe", 
-  img:"foodstack" , 
-  github:"https://github.com/Chucho-Kun/food-stack-next",
-  text:"Food kiosco style platform for real-time order management, featuring user, kitchen, and completed order views. Built on Next + React + Prisma [PostgreSQL]"
 }];
 
 let html = '';
